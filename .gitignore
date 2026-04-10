@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.env
+
+# Data
+*.csv
+*.json
+!processed_reviews.json # Keep processed results for demo
+!requirements.txt
+!README.md
+
+# OS
+.DS_Store

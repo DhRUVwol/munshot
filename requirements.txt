@@ -1,0 +1,12 @@
+playwright
+playwright-stealth
+pandas
+langgraph
+langchain
+langchain-openai
+fastapi
+uvicorn
+pydantic
+streamlit
+plotly
+requests
